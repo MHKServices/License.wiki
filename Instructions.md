@@ -9,7 +9,7 @@ Personalized video marker Software Instructions
 2. Prepare CSV File
    - Ensure your CSV file is formatted correctly.
    - The CSV file should contain a column named 'WebsiteURL' which lists the URLs of the websites you want to Advertise.
-   - The CSV file should contain another column 'name' which lists the Advertiser Names of the people you want to Advertise.
+   - The CSV file should contain another column 'Name' which lists the Advertiser Names of the people you want to Advertise.
 
 4. Using the Software
    - Run the 'Website Advertisements' software.
