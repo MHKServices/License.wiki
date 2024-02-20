@@ -1,4 +1,4 @@
-MHK Software License - 2023
+MIT Software License - 2024
 
 Grant of License:
 
